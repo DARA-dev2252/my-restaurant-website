@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>my-restaurant-website</title>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="tube.css">
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-google-plus-g"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fas fa-search"></i></a>
+    </div>
+    <div class="user-links">
+      <a href="#">Log in</a> | 
+      <a href="#">Register Now</a> | 
+      <span>0 Items - ($0.00)</span>
+    </div>
+  </div>
+
+  <!-- Contact Bar -->
+  <div class="contact-bar">
+    <div class="contact-info">
+      <strong><i class="fas fa-phone-alt"></i> Call US:</strong> (+234) 704 080 4868 <br>
+      <small><i class="fas fa-envelope"></i> E-mail: HOPskills@gmail.com</small>
+    </div>
+    <div class="logo">Fresh<span>Meal</span> Shop</div>
+    <div class="working-hours">
+      <strong><i class="fas fa-clock"></i> Working Hours:</strong> <br>
+      <small>Mon - Sat (8.00am - 12.00am)</small>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#" class="active">Home</a>
+    <a href="about-us.html">About us</a>
+    <a href="#">Products</a>
+    <a href="#">Blog</a>
+    <a href="#">Shop</a>
+    <a href="#">Services</a>
+    <a href="#">Gallery</a>
+    <a href="contact-us.htm">Contact us</a>
+  </nav>
+
+  <!-- Banner -->
+  <div class="banner">
+    <img src="grocery.background.jpg" alt="" class="banner-img">
+    <div class="banner-text">
+      <h4>Welcome to <span class="freshmeal">FreshMeal</span></h4>
+      <h1>The World Best <span class="highlight">Shoping</span> Website</h1>
+      <p>
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry.<br>
+        Lorem Ipsum has been the industry's standard dummy.
+      </p>
+      <div class="buttons">
+        <a href="#" class="btn yellow">Read More</a>
+        <a href="#" class="btn dark">Shop Now</a>
+      </div>
+    </div>
+  </div>
+
+  <h1 class="top-product">
+    <span style="color: orangered"><strong>Top Products</strong></span>
+  </h1>
+  <br><br>
+
+  <!-- Product Cards -->
+  <section class="card-parent">
+    <div class="card">
+      <img src="download.jpeg" alt="" class="card-image">
+      <hr>
+      <h2>Jollof-Rice</h2><br>
+      <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Atque magnam et excepturi dolores saepe aliquid inventore dignissimos consequatur vero doloribus earum, nobis sint incidunt rerum ipsum laborum fugiat voluptate voluptatibus.</p>
+      <hr><br><br>
+      <h3><strong>$500</strong></h3>
+    </div>
+
+    <div class="card">
+      <img src="download.jpeg" alt="" class="card-image">
+      <hr>
+      <h2>Jollof-Rice</h2><br>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequatur quos illo vel! Corporis velit ut, fuga doloribus ex illum nihil! Repellendus, tempora? Atque consequuntur ratione in tempore ut incidunt obcaecati.</p>
+      <hr><br><br>
+      <h3><strong>$500</strong></h3>
+    </div>
+
+    <div class="card">
+      <img src="download.jpeg" alt="" class="card-image">
+      <hr>
+      <h2>Jollof-Rice</h2><br>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi architecto, voluptatem suscipit nesciunt, iusto quod omnis tempore similique enim, tenetur voluptatum incidunt sapiente iste nihil culpa velit accusantium optio officia.</p>
+      <hr><br><br>
+      <h3><strong>$500</strong></h3>
+    </div>
+
+    <div class="card">
+      <img src="download.jpeg" alt="" class="card-image">
+      <hr>
+      <h2>Jollof-Rice</h2><br>
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Soluta, incidunt quis veritatis officiis vel architecto labore excepturi alias hic aspernatur dolor aperiam ipsam dolorum nihil doloremque ipsa. Quibusdam, dicta odit!</p>
+      <hr><br><br>
+      <h3><strong>$500</strong></h3><br>
+    </div>
+    <br><br>
+  </section>
+
+  <!-- Carousel -->
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2" class="d-block w-100" alt="Restaurant Interior" style="height: 500px; object-fit: cover; border-radius: 20px;">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Welcome to Our Restaurant</h5>
+          <p>Experience fine dining with a cozy atmosphere.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" class="d-block w-100" alt="Delicious Food" style="height: 500px; object-fit: cover; border-radius: 20px;">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Delicious Meals</h5>
+          <p>Prepared with the freshest ingredients every day.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" class="d-block w-100" alt="Dining Table" style="height: 500px; object-fit: cover; border-radius: 20px;">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Enjoy with Friends</h5>
+          <p>Great food tastes better when shared.</p>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <br><br>
+
+  <!-- Middle Cards -->
+  <section class="middle-card-parent">
+    <div class="middle-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDOooaNE_KdU7GqMBi_JIbtnIify1sruQ0xA&s" alt="" class="card-image">
+      <hr>
+      <h2>.....</h2><br>
+      <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Atque magnam et excepturi dolores saepe aliquid inventore dignissimos consequatur vero doloribus earum, nobis sint incidunt rerum ipsum laborum fugiat voluptate voluptatibus.</p>
+      <hr><br><br>
+    </div>
+
+    <div class="middle-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDOooaNE_KdU7GqMBi_JIbtnIify1sruQ0xA&s" alt="" class="card-image">
+      <hr>
+      <h2>....</h2><br>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequatur quos illo vel! Corporis velit ut, fuga doloribus ex illum nihil! Repellendus, tempora? Atque consequuntur ratione in tempore ut incidunt obcaecati.</p>
+      <hr><br><br>
+    </div>
+
+    <div class="middle-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDOooaNE_KdU7GqMBi_JIbtnIify1sruQ0xA&s" alt="" class="card-image">
+      <hr>
+      <h2>....</h2><br>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi architecto, voluptatem suscipit nesciunt, iusto quod omnis tempore similique enim, tenetur voluptatum incidunt sapiente iste nihil culpa velit accusantium optio officia.</p>
+      <hr><br><br>
+    </div>
+
+    <div class="middle-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDOooaNE_KdU7GqMBi_JIbtnIify1sruQ0xA&s" alt="" class="card-image">
+      <hr>
+      <h2>....</h2><br>
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Soluta, incidunt quis veritatis officiis vel architecto labore excepturi alias hic aspernatur dolor aperiam ipsam dolorum nihil doloremque ipsa. Quibusdam, dicta odit!</p>
+      <hr><br><br>
+      <br>
+    </div>
+    <br><br>
+  </section>
+
+  <!-- Services -->
+  <section class="services">
+    <h2>Our services</h2>
+    <hr>
+    <div class="service-container">
+      <div class="service-box">
+        <div class="icon"><i class="fa fa-truck"></i></div>
+        <h3>Free Home delivery</h3>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+
+      <div class="service-box yellow">
+        <div class="icon"><i class="fa fa-briefcase"></i></div>
+        <h3>30 Days ReturnServices</h3>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+
+      <div class="service-box">
+        <div class="icon"><i class="fa fa-dollar-sign"></i></div>
+        <h3>Money Back Guaranteed</h3>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Deal Section -->
+  <div class="deal-section">
+    <h2>Big Deals of the Week</h2>
+    <div class="countdown">
+      <div class="time-box">
+        <span id="days">02</span>
+        <p>Days</p>
+      </div>
+      <div class="time-box">
+        <span id="hours">24</span>
+        <p>Hours</p>
+      </div>
+      <div class="time-box">
+        <span id="minutes">55</span>
+        <p>Minutes</p>
+      </div>
+      <div class="time-box">
+        <span id="seconds">58</span>
+        <p>Seconds</p>
+      </div>
+    </div>
+  </div>
+  <br><br>
+
+  <!-- Blog Cards -->
+  <div class="card-container">
+    <div class="card">
+      <img src="download (1).jpeg" alt="Cake and Coffee">
+      <div class="card-content">
+        <p class="meta">July 03, 2017 &nbsp;&nbsp; Posted by <span>FreshMeal</span> &nbsp;&nbsp; 12 Comments</p>
+        <h3>Lorem Ipsum is simply dummy text of the printing Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab quaerat nemo numquam temporibus quod doloribus atque inventore nihil blanditiis, magnam distinctio ipsum ratione sint expedita explicabo incidunt tenetur, deserunt accusamus!</h3>
+        <p class="desc">
+          It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more letters.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="download (1).jpeg" alt="Macarons">
+      <div class="card-content">
+        <p class="meta">July 03, 2017 &nbsp;&nbsp; Posted by <span>FreshMeal</span> &nbsp;&nbsp; 12 Comments</p>
+        <h3>Lorem Ipsum is simply dummy text of the printing Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cupiditate, alias cum quod totam architecto, officiis accusantium doloribus corrupti officia aperiam nesciunt odit reprehenderit eos deserunt voluptatibus dignissimos natus in quibusdam.</h3>
+        <p class="desc">
+          It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more letters.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Blog Button -->
+  <div class="btn-wrapper">
+    <button class="view-btn">View All</button>
+  </div>
+
+  <!-- Map -->
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126830.2121622082!2d3.2983!3d6.5244!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8b15d7b3f1f7%3A0x2b0d0b7a79a71e8f!2sLagos%2C%20Nigeria!5e0!3m2!1sen!2sng!4v1692800000000!5m2!1sen!2sng" width="100%" height="400" frameborder="0"></iframe>
+
+  <!-- contact us -->
+  <div class="contact-us">
+   <strong><h1>Contact-Us</h1></strong><hr>
+   <div class="contact-section">
+  
+  <div class="contact-item">
+    <div class="icon">
+      📞
+    </div>
+    <div class="details">
+      <strong>Call us:</strong><br>
+     (+234) 704 080 4868
+    </div>
+  </div>
+
+  <div class="contact-item">
+    <div class="icon">
+      ✉️
+    </div>
+    <div class="details">
+      <strong>E-mail ::</strong><br>
+     adebisioluwadarasimi468@gmail.com
+    </div>
+  </div>
+
+  <div class="contact-item">
+    <div class="icon">
+      🕒
+    </div>
+    <div class="details">
+      <strong>Working Hours:</strong><br>
+      Mon - Sat (8.00am - 12.00am)
+    </div>
+
+    <div class="icon">
+      📞
+    </div>
+    <div class="details">
+      <strong>Call us:</strong><br>
+        <p><a href="tel:0704 080 4868">0704 080 4868</a></p>
+     
+    </div>
+  </div>
+
+  <div class="contact-item">
+    <div class="icon">
+      ✉️
+    </div>
+    <div class="details">
+      <strong>E-mail ::</strong><br>
+      <p><a href="mailto:kinggsclan@gmail.com">adebisioluwadarasimi468@gmail.com</a></p>
+    </div>
+  </div>
+
+  <div class="contact-item">
+    <div class="icon">
+      🕒
+    </div>
+    <div class="details">
+      <strong>Working Hours:</strong><br>
+      Mon - Sat (8.00am - 12.00am)
+    </div>
+  </div>
+  </div>
+</div>
+  </div>
+
+
+
+
+
+  <footer class="footer">
+  <div class="footer-container">
+    <!-- About Us -->
+    <div class="footer-box">
+      <h3>About us</h3>
+      <p>It was popularised in the 1960 with the release of Latest sheets containing Lorem Ipsum passage.</p>
+      <button class="read-more">Read More</button>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-box">
+      <h3>Quik Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Contact us</a></li>
+      </ul>
+    </div>
+
+    <!-- Follow Us -->
+    <div class="footer-box">
+      <h3>Follow Us</h3>
+      <ul class="social">
+        <li><a href="#"><i class="fa fa-facebook"></i> Facebook</a></li>
+        <li><a href="#"><i class="fa fa-twitter"></i> Twitter</a></li>
+        <li><a href="#"><i class="fa fa-google-plus"></i> Google +</a></li>
+        <li><a href="#"><i class="fa fa-instagram"></i> Instagram</a></li>
+      </ul>
+    </div>
+
+    <!-- Instagram Feed -->
+    <div class="footer-box">
+      <h3>Instagram</h3>
+      <div class="instagram-images">
+        <!-- Replace with your own images -->
+        <img src="https://via.placeholder.com/80" alt="">
+        <img src="https://via.placeholder.com/80" alt="">
+        <img src="https://via.placeholder.com/80" alt="">
+        <img src="https://via.placeholder.com/80" alt="">
+        <img src="https://via.placeholder.com/80" alt="">
+        <img src="https://via.placeholder.com/80" alt="">
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>Copyright © 2025. This Is A Daidara-Website <span>(Daidara-Website) </span>.</p>
+    <p>Call this number to build your websites:<p><a href="tel:0704 080 4868">0704 080 4868</a></p>
+      
+  </div>
+</footer>
+
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script src="bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

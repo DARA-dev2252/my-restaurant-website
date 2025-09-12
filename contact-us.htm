@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - FreshBite Catering</title>
+  <style>
+    /* General */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #333;
+    }
+
+    /* Header */
+    .header {
+      background: green;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    .header nav {
+      margin-top: 10px;
+    }
+
+    .header nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+
+    .header nav a.active,
+    .header nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Contact Section */
+    .contact {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #f5fff5;
+      border-left: 6px solid green;
+      border-radius: 8px;
+    }
+
+    .contact h2 {
+      text-align: center;
+      color: green;
+      margin-bottom: 20px;
+    }
+
+    .contact form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact input,
+    .contact textarea {
+      margin: 10px 0;
+      padding: 12px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .contact textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .contact button {
+      background: green;
+      color: white;
+      border: none;
+      padding: 14px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 6px;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    .contact button:hover {
+      background: darkgreen;
+    }
+
+    /* Footer */
+    .footer {
+      background: green;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <h1>FreshBite Catering</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about-us.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 FreshBite Catering | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Demo script: handle form submission
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      let name = document.getElementById("name").value;
+      let email = document.getElementById("email").value;
+      let message = document.getElementById("message").value;
+
+      alert(`Thank you, ${name}! Your message has been received.\n\nWe will contact you at ${email} soon.`);
+      
+      // Clear form
+      this.reset();
+    });
+  </script>
+</body>
+</html>
